@@ -1,0 +1,4 @@
+FROM python:latest
+ENV API_KEY=demo_hardcoded_secret_do_not_use
+ADD https://example.com/archive.tar.gz /tmp/
+CMD ["python", "app.py"]
